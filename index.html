@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรงเรียนฉัตรดรุณ (Chat Darun School)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="about_school.html">เกี่ยวกับโรงเรียน</a></li>
+                <li><a href="#about">เกี่ยวกับเรา</a></li>
+                <li class="dropdown">
+                    <a href="#curriculum" class="dropbtn">หลักสูตร <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="grade1.html">ป.1</a></li>
+                        <li><a href="grade2.html">ป.2</a></li>
+                        <li><a href="grade3.html">ป.3</a></li>
+                        <li><a href="grade4.html">ป.4</a></li>
+                        <li><a href="grade5.html">ป.5</a></li>
+                        <li><a href="grade6.html">ป.6</a></li>
+                    </ul>
+                </li>
+                <li><a href="#gallery">กิจกรรม</a></li>
+                <li><a href="#contact" class="btn-contact">ติดต่อเรา</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal fade-bottom">ยินดีต้อนรับสู่ <br><span class="highlight">โรงเรียนฉัตรดรุณ</span></h1>
+            <p class="reveal fade-bottom delay-1">พื้นที่แห่งการเรียนรู้อย่างสร้างสรรค์ รอยยิ้ม และความสุข
+                สำหรับนักเรียนชั้นประถมศึกษาปีที่ 1 - 6</p>
+            <div class="hero-buttons reveal fade-bottom delay-2">
+                <a href="#contact" class="btn-primary">สมัครเรียนเลย <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#about" class="btn-secondary">ทำความรู้จักเรา</a>
+            </div>
+        </div>
+        <div class="hero-image-container reveal fade-right delay-1">
+            <div class="blob-bg"></div>
+            <!-- Assuming the image is copied, using relative path if possible, but let's use a placeholder first, or link to the generated artifact -->
+            <img src="6.jpeg" alt=" " class="hero-img">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header reveal fade-bottom">
+            <span class="subtitle">ทำไมต้องฉัตรดรุณ?</span>
+            <h2>เติบโตอย่างมีความสุข ในสภาพแวดล้อมที่ดี</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-card reveal fade-bottom">
+                <div class="icon-wrapper color-1">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3>เรียนด้วยความสุข</h3>
+                <p>เน้นการเรียนรู้ผ่านการเล่นและกิจกรรมที่สนุกสนาน (Play-based learning) เพื่อให้เด็กๆ รักการมาโรงเรียน
+                </p>
+            </div>
+            <div class="about-card reveal fade-bottom delay-1">
+                <div class="icon-wrapper color-2">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h3>เสริมสร้างความคิด</h3>
+                <p>พัฒนาทักษะการคิดวิเคราะห์ ความคิดสร้างสรรค์ และจินตนาการอย่างไร้ขีดจำกัด</p>
+            </div>
+            <div class="about-card reveal fade-bottom delay-2">
+                <div class="icon-wrapper color-3">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <h3>เติบโตอย่างสมวัย</h3>
+                <p>ดูแลทั้งพัฒนาการทางร่างกาย สติปัญญา อารมณ์ และสังคมอย่างใกล้ชิดด้วยคุณครูที่เอาใจใส่</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="curriculum">
+        <div class="curriculum-bg"></div>
+        <div class="section-header reveal fade-bottom">
+            <span class="subtitle">หลักสูตรของเรา</span>
+            <h2>การเรียนรู้ที่เหมาะกับแต่ละช่วงวัย</h2>
+        </div>
+        <div class="curriculum-container">
+            <!-- Grade 1-3 -->
+            <div class="curr-card reveal fade-left">
+                <div class="curr-img">
+                    <img src="4.jpeg" alt="ประถมศึกษาตอนต้น">
+                    <div class="badge badge-primary">ป.1 - ป.3</div>
+                </div>
+                <div class="curr-content">
+                    <h3>ช่วงวัยแห่งการวางรากฐาน</h3>
+                    <p>มุ่งเน้นการอ่านออก เขียนได้ คิดเลขเป็น ควบคู่กับการพัฒนาทักษะชีวิตเบื้องต้น
+                        ผ่านกิจกรรมที่น่าสนใจและสื่อการสอนที่กระตุ้นความอยากรู้อยากเห็น</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check"></i> ทักษะภาษาและการสื่อสาร</li>
+                        <li><i class="fa-solid fa-check"></i> คณิตศาสตร์พื้นฐานสนุกคิด</li>
+                        <li><i class="fa-solid fa-check"></i> ศิลปะและดนตรีเพื่อจินตนาการ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Grade 4-6 -->
+            <div class="curr-card reveal fade-right">
+                <div class="curr-img">
+                    <img src="5.jpeg" alt="ประถมศึกษาตอนปลาย">
+                    <div class="badge badge-secondary">ป.4 - ป.6</div>
+                </div>
+                <div class="curr-content">
+                    <h3>ช่วงวัยแห่งการค้นพบตนเอง</h3>
+                    <p>ต่อยอดความรู้สู่การคิดวิเคราะห์ขั้นสูง การทำงานเป็นทีม และการใช้เทคโนโลยีเบื้องต้น
+                        เพื่อเตรียมความพร้อมสู่การเรียนในระดับมัธยมศึกษา</p>
+                    <ul class="feature-list">
+                        <li><i class="fa-solid fa-check"></i> วิทยาศาสตร์และการทดลอง</li>
+                        <li><i class="fa-solid fa-check"></i> เทคโนโลยีและการโค้ดดิ้งสำหรับเด็ก</li>
+                        <li><i class="fa-solid fa-check"></i> โครงงานบูรณาการ (Project-based)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="section-header reveal fade-bottom">
+            <span class="subtitle">ภาพความประทับใจ</span>
+            <h2>บรรยากาศและกิจกรรม</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal fade-bottom"><img src="กจก1.jpeg" alt="กิจกรรม"></div>
+            <div class="gallery-item reveal fade-bottom delay-1"><img src="กจก2.jpeg" alt="กิจกรรม"></div>
+            <div class="gallery-item reveal fade-bottom delay-2"><img src="กจก3.jpeg" alt="กิจกรรม"></div>
+            <div class="gallery-item reveal fade-bottom"><img src="กจก4.jpeg" alt="กิจกรรม"></div>
+            <div class="gallery-item reveal fade-bottom delay-1"><img src="กจก5.jpeg" alt="กิจกรรม"></div>
+            <div class="gallery-item reveal fade-bottom delay-2"><img src="กจก6.jpeg" alt="กิจกรรม"></div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Contact -->
+    <section id="contact" class="cta">
+        <div class="cta-box reveal fade-bottom">
+            <h2>พร้อมที่จะมาเป็นครอบครัวเดียวกันหรือยัง?</h2>
+            <p>เปิดรับสมัครนักเรียนใหม่ ปีการศึกษา 2569 ยินดีต้อนรับหนูน้อยทุกคนเข้าสู่โรงเรียนฉัตรดรุณ</p>
+            <form class="contact-form">
+                <div class="input-group">
+                    <input type="text" placeholder="ชื่อผู้ปกครอง" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" placeholder="เบอร์โทรศัพท์" required>
+                </div>
+                <button type="submit" class="btn-primary">สนใจรับข้อมูลเพิ่มเติม</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+                    </a>
+                    <p>โรงเรียนประถมศึกษาทางเลือก สร้างสรรค์พัฒนาการสมวัย อบอุ่นเหมือนอยู่บ้าน</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-line"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>เมนูทางลัด</h3>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="#curriculum">หลักสูตร</a></li>
+                        <li><a href="#gallery">กิจกรรม</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>ติดต่อเรา</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> 123 ถ.สุขุมวิท เขตวัฒนา กรุงเทพฯ 10110</p>
+                    <p><i class="fa-solid fa-phone"></i> 02-222-2222</p>
+                    <p><i class="fa-solid fa-envelope"></i> Admin@chatdarun.ac.th</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 โรงเรียนฉัตรดรุณ (Chat Darun School). All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

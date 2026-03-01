@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ห้องเรียน ป.6 - โรงเรียนฉัตรดรุณ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-light), var(--tertiary));
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+        }
+
+        .grade-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .grade-section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .grade-section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .res-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .res-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--secondary);
+        }
+
+        .res-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 20px;
+        }
+
+        .icon-blue {
+            background-color: rgba(77, 168, 218, 0.1);
+            color: #4DA8DA;
+        }
+
+        .icon-green {
+            background-color: rgba(85, 180, 147, 0.1);
+            color: #55B493;
+        }
+
+        .icon-orange {
+            background-color: rgba(229, 135, 68, 0.1);
+            color: #E58744;
+        }
+
+        .icon-purple {
+            background-color: rgba(153, 102, 255, 0.1);
+            color: #9966FF;
+        }
+
+        .icon-red {
+            background-color: rgba(239, 83, 80, 0.1);
+            color: #EF5350;
+        }
+
+        .icon-teal {
+            background-color: rgba(0, 150, 136, 0.1);
+            color: #009688;
+        }
+
+        .res-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .res-card p {
+            color: var(--text-light);
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+
+        .res-btn {
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 20px;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            font-weight: 500;
+            transition: var(--transition);
+            border: 1px solid #EEE;
+        }
+
+        .res-card:hover .res-btn {
+            background-color: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">หน้าแรก</a></li>
+                <li><a href="about_school.html">เกี่ยวกับโรงเรียน</a></li>
+                <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                <li class="dropdown">
+                    <a href="index.html#curriculum" class="dropbtn" style="color: var(--accent);">หลักสูตร <i
+                            class="fa-solid fa-chevron-down" style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="grade1.html">ป.1</a></li>
+                        <li><a href="grade2.html">ป.2</a></li>
+                        <li><a href="grade3.html">ป.3</a></li>
+                        <li><a href="grade4.html">ป.4</a></li>
+                        <li><a href="grade5.html">ป.5</a></li>
+                        <li><a href="grade6.html" style="color: var(--accent);">ป.6</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#gallery">กิจกรรม</a></li>
+                <li><a href="index.html#contact" class="btn-contact">ติดต่อเรา</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="reveal fade-bottom">
+            <h1>พื้นที่เรียนรู้ ชั้นประถมศึกษาปีที่ 6</h1>
+            <p>รวบรวมหลักสูตร บทเรียนออนไลน์ และข้อสอบสำหรับนักเรียน ป.6</p>
+        </div>
+    </header>
+    <!-- Curriculum -->
+    <section class="grade-section reveal fade-bottom">
+        <h2 class="grade-section-title">โครงสร้างหลักสูตร ป.6</h2>
+        <div class="resource-grid">
+            <div class="res-card">
+                <div class="res-icon icon-blue"><i class="fa-solid fa-language"></i></div>
+                <h3>ภาษาไทย</h3>
+                <p>หลักภาษา (คำต่างประเทศ ราชาศัพท์ ประโยคความซ้อน) วรรณคดี (ขุนช้างขุนแผน รามเกียรติ์) การเขียน (คำขวัญ
+                    ย่อความ)</p>
+                <a href="grade6_thai.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-orange"><i class="fa-solid fa-calculator"></i></div>
+                <h3>คณิตศาสตร์</h3>
+                <p>ห.ร.ม. ค.ร.น. เศษส่วน ทศนิยม อัตราส่วน ร้อยละ สมการ รูปเรขาคณิต (พื้นที่/เส้นรอบรูป) แผนผังและสถิติ
+                </p>
+                <a href="grade6_math.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-green"><i class="fa-solid fa-flask"></i></div>
+                <h3>วิทยาศาสตร์และเทคโนโลยี</h3>
+                <p>ระบบร่างกายมนุษย์ การแยกสาร วงจรไฟฟ้า หิน ซากดึกดำบรรพ์ ภัยธรรมชาติ วิทยาการคำนวณ (เขียนโปรแกรม)</p>
+                <a href="grade6_science.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-red"><i class="fa-solid fa-landmark"></i></div>
+                <h3>สังคมศึกษา ศาสนา และวัฒนธรรม</h3>
+                <p>พระพุทธศาสนา กฎหมายรัฐธรรมนูญ ประชาธิปไตย เศรษฐกิจพอเพียง ภูมิศาสตร์ (ภัยพิบัติ)</p>
+                <a href="grade6_social.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-teal"><i class="fa-solid fa-hourglass-half"></i></div>
+                <h3>ประวัติศาสตร์</h3>
+                <p>การก่อตั้งอาณาจักรรัตนโกสินทร์ พัฒนาการของชาติไทย และบุคคลสำคัญในประวัติศาสตร์</p>
+                <a href="grade6_history.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-purple"><i class="fa-solid fa-earth-americas"></i></div>
+                <h3>ภาษาต่างประเทศ (ภาษาอังกฤษ)</h3>
+                <p>ทักษะการฟัง พูด อ่าน เขียน บทสนทนาใกล้ตัว ไวยากรณ์ (Tenses, Comparison) เทศกาลและสถานที่ท่องเที่ยว
+                </p>
+                <a href="grade6_english.html" class="res-btn">ดูรายละเอียด</a>
+            </div>
+        </div>
+    </section>
+    <!-- E-Learning -->
+    <section class="grade-section reveal fade-bottom" style="background-color: var(--bg-white);">
+        <h2 class="grade-section-title">บทเรียนออนไลน์ ป.6</h2>
+        <div class="resource-grid">
+            <div class="res-card">
+                <div class="res-icon icon-blue"><i class="fa-solid fa-video"></i></div>
+                <h3>สื่อการสอนวิดีโอ</h3>
+                <p>คลังวิดีโอติวเข้ม ตะลุยโจทย์ และเคล็ดลับวิชาต่างๆ แบบกระชับเข้าใจง่าย</p>
+                <a href="https://dltv.ac.th/teachplan/lists/6/1000/MjU2OCAvIDI=" target="_blank"
+                    class="res-btn">เข้าสู่บทเรียน</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-orange"><i class="fa-solid fa-gamepad"></i></div>
+                <h3>เกมการศึกษา</h3>
+                <p>เกมแบบทดสอบเชิงแข่งขัน กิจกรรมท้าประลองสมองกับเพื่อน ๆ</p>
+                <a href="#" class="res-btn">เล่นเกมตอนนี้</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-green"><i class="fa-solid fa-book-open"></i></div>
+                <h3>ใบงานอิเล็กทรอนิกส์</h3>
+                <p>สรุป Short Note ทุกวิชาให้ดาวน์โหลดไว้อ่านเตรียมตัวสอบ</p>
+                <a href="https://dltv.ac.th/teachplan/lists/6/1000/MjU2OCAvIDI=" target="_blank"
+                    class="res-btn">ดาวน์โหลด</a>
+            </div>
+        </div>
+    </section>
+    <!-- Exams -->
+    <section class="grade-section reveal fade-bottom">
+        <h2 class="grade-section-title">คลังข้อสอบ ป.6</h2>
+        <div class="resource-grid">
+            <div class="res-card">
+                <div class="res-icon icon-blue"><i class="fa-solid fa-file-signature"></i></div>
+                <h3>แบบทดสอบก่อนเรียน</h3>
+                <p>วัดพื้นฐานตัวเองเพื่อวางแผนปรับปรุงการเรียนก่อนสอบจริง</p>
+                <a href="https://diamond-pn.blogspot.com/p/6.html" target="_blank" class="res-btn">เริ่มทำแบบทดสอบ</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-orange"><i class="fa-solid fa-clipboard-check"></i></div>
+                <h3>แบบทดสอบหลังเรียน</h3>
+                <p>วัดความรู้และประเมินผลตัวเองหลักจากที่ได้เรียนจบบท</p>
+                <a href="https://diamond-pn.blogspot.com/p/6.html" target="_blank" class="res-btn">เริ่มทำแบบทดสอบ</a>
+            </div>
+            <div class="res-card">
+                <div class="res-icon icon-green"><i class="fa-solid fa-award"></i></div>
+                <h3>ข้อสอบปลายภาค</h3>
+                <p>เตรียมพร้อมตะลุยโจทย์เนื้อหารวมครอบคลุมทั้งภาคเรียน</p>
+                <a href="https://drive.google.com/drive/folders/1mhkBPAhdvXQ43lwVYGMJ_wFmQM6i7env" target="_blank"
+                    class="res-btn">ดูข้อสอบ</a>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+                    </a>
+                    <p>โรงเรียนประถมศึกษาทางเลือก สร้างสรรค์พัฒนาการสมวัย อบอุ่นเหมือนอยู่บ้าน</p>
+                </div>
+                <div class="footer-links">
+                    <h3>เมนูทางลัด</h3>
+                    <ul>
+                        <li><a href="index.html#home">หน้าแรก</a></li>
+                        <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="index.html#curriculum">หลักสูตร</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>ติดต่อเรา</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> กรุงเทพฯ</p>
+                    <p><i class="fa-solid fa-phone"></i> 02-XXX-XXXX</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

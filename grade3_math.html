@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิชาคณิตศาสตร์ ป.3 - โรงเรียนฉัตรดรุณ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-light), var(--tertiary));
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: #E58744;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .content-card {
+            background: white;
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 30px;
+            line-height: 1.8;
+            border-top: 5px solid #E58744;
+        }
+
+        .content-card h2 {
+            color: var(--text-main);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .content-card h2 i {
+            color: #E58744;
+        }
+
+        .content-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .content-card ul li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #E0E0E0;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .content-card ul li::before {
+            content: '\f0da';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: #E58744;
+        }
+
+        .btn-back {
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 30px;
+            background-color: var(--text-main);
+            color: white;
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+            margin-top: 20px;
+        }
+
+        .btn-back:hover {
+            background-color: #E58744;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">หน้าแรก</a></li>
+                <li><a href="about_school.html">เกี่ยวกับโรงเรียน</a></li>
+                <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                <li class="dropdown">
+                    <a href="index.html#curriculum" class="dropbtn" style="color: var(--accent);">หลักสูตร <i
+                            class="fa-solid fa-chevron-down" style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="grade1.html">ป.1</a></li>
+                        <li><a href="grade2.html">ป.2</a></li>
+                        <li><a href="grade3.html" style="color: var(--accent);">ป.3</a></li>
+                        <li><a href="grade4.html">ป.4</a></li>
+                        <li><a href="grade5.html">ป.5</a></li>
+                        <li><a href="grade6.html">ป.6</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#gallery">กิจกรรม</a></li>
+                <li><a href="index.html#contact" class="btn-contact">ติดต่อเรา</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="reveal fade-bottom">
+            <div style="font-size: 4rem; color: #E58744; margin-bottom: 20px;"><i class="fa-solid fa-calculator"></i>
+            </div>
+            <h1>วิชาคณิตศาสตร์ ป.3</h1>
+            <p>จำนวนนับไม่เกิน 100,000 การบวกและการลบ การคูณและการหาร แผนภูมิรูปภาพและแผนภูมิแท่ง การวัดความยาว เวลา
+                การชั่ง การตวง</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="content-section reveal fade-bottom">
+        <div class="content-card">
+            <h2><i class="fa-solid fa-book-open"></i> คำอธิบายรายวิชา</h2>
+            <p>ศึกษาการอ่านและการเขียนเพื่อให้เข้าใจหลักและค่าของตัวเลขในจำนวนนับไม่เกิน 100,000
+                การบวกและการลบจำนวนที่เพิ่มระดับความซับซ้อนขึ้น
+                เรียนรู้และฝึกฝนทักษะการคูณและการหารเพื่อนำไปใช้แก้โจทย์ปัญหา
+                พร้อมกับเรียนรู้การเก็บข้อมูลเพื่อนำเสนอในรูปแบบแผนภูมิรูปภาพและแผนภูมิแท่ง รวมถึงการชั่ง ตวง วัดความยาว
+                และการคำนวณเวลาเบื้องต้น</p>
+        </div>
+
+        <div class="content-card">
+            <h2><i class="fa-solid fa-list-check"></i> หน่วยการเรียนรู้หลัก</h2>
+            <ul>
+                <li>หน่วยการเรียนรู้ที่ 1: จำนวนนับไม่เกิน 100,000 และการบวกลบ</li>
+                <li>หน่วยการเรียนรู้ที่ 2: การคูณและการหาร</li>
+                <li>หน่วยการเรียนรู้ที่ 3: การวัดความยาว การชั่ง การตวง และเวลา</li>
+                <li>หน่วยการเรียนรู้ที่ 4: เค้าโครงข้อมูล แผนภูมิรูปภาพและแผนภูมิแท่ง</li>
+            </ul>
+        </div>
+
+        <div class="content-card">
+            <h2><i class="fa-solid fa-bullseye"></i> จุดประสงค์การเรียนรู้</h2>
+            <ul>
+                <li>บวก ลบ คูณ และหาร จำนวนที่กำหนดให้พร้อมนำเสนอขั้นตอนการคิดได้</li>
+                <li>เลือกใช้หน่วยมาตรฐานในการวัดความยาว ชั่ง และตวงได้อย่างเหมาะสม</li>
+                <li>สามารถบอกเวลาและแก้โจทย์ปัญหาเกี่ยวกับเวลาในชีวิตประจำวันได้</li>
+                <li>อ่านข้อมูลและวิเคราะห์จากแผนภูมิรูปภาพหรือแผนภูมิแท่งได้อย่างถูกต้อง</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="grade3.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> ย้อนกลับไปหน้า ป.3</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

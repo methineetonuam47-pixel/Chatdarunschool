@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกี่ยวกับโรงเรียน - โรงเรียนฉัตรดรุณ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-light), var(--tertiary));
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--text-main);
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: var(--shadow-hover);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .vision-mission {
+            background-color: var(--bg-white);
+            padding: 80px 20px;
+        }
+
+        .vm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .vm-card {
+            background: var(--bg-light);
+            padding: 50px 40px;
+            border-radius: 30px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .vm-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .vm-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .vm-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--text-main);
+        }
+
+        .vm-card p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .director-msg {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .director-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 30px;
+            border: 5px solid var(--tertiary);
+        }
+
+        .director-msg h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .director-msg blockquote {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .director-msg blockquote::before {
+            content: '\f10d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: -20px;
+            left: -30px;
+            font-size: 2rem;
+            color: var(--secondary);
+            opacity: 0.5;
+        }
+
+        .director-title {
+            color: var(--accent);
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">หน้าแรก</a></li>
+                <li><a href="about_school.html" style="color: var(--accent);">เกี่ยวกับโรงเรียน</a></li>
+                <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                <li class="dropdown">
+                    <a href="index.html#curriculum" class="dropbtn">หลักสูตร <i class="fa-solid fa-chevron-down"
+                            style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="grade1.html">ป.1</a></li>
+                        <li><a href="grade2.html">ป.2</a></li>
+                        <li><a href="grade3.html">ป.3</a></li>
+                        <li><a href="grade4.html">ป.4</a></li>
+                        <li><a href="grade5.html">ป.5</a></li>
+                        <li><a href="grade6.html">ป.6</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#gallery">กิจกรรม</a></li>
+                <li><a href="index.html#contact" class="btn-contact">ติดต่อเรา</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="reveal fade-bottom">
+            <h1>เกี่ยวกับโรงเรียน</h1>
+            <p>รู้จักกับโรงเรียนฉัตรดรุณ สถานที่แห่งการบ่มเพาะเมล็ดพันธุ์แห่งความรู้ คู่คุณธรรม สู่การเติบโตอย่างยั่งยืน
+            </p>
+        </div>
+    </header>
+
+    <!-- History / General Info -->
+    <section class="about-section reveal fade-bottom">
+        <div class="about-grid">
+            <div class="about-content">
+                <h2>ประวัติความเป็นมา</h2>
+                <p>โรงเรียนฉัตรดรุณ ก่อตั้งขึ้นด้วยเจตนารมณ์ที่ต้องการสร้าง "พื้นที่ปลอดภัยและเป็นมิตร"
+                    สำหรับการเรียนรู้ของเด็กระดับชั้นประถมศึกษา เราเชื่อว่าเด็กทุกคนมีศักยภาพและพรสวรรค์ที่ซ่อนอยู่
+                    หน้าที่ของเราคือการสร้างสภาพแวดล้อมที่เอื้อต่อการค้นพบและพัฒนาศักยภาพเหล่านั้น</p>
+                <p>ตลอดระยะเวลาที่ผ่านมา โรงเรียนฉัตรดรุณได้พัฒนารูปแบบการสอนที่ทันสมัย
+                    บูรณาการเทคโนโลยีเข้ากับการเรียนการสอน และเน้นให้นักเรียนได้ลงมือปฏิบัติจริง (Active Learning)
+                    เพื่อเตรียมความพร้อมให้พวกเขาก้าวสู่โลกกว้างได้อย่างมั่นใจ</p>
+            </div>
+            <div class="about-image">
+                <img src="2.jpeg" alt="บรรยากาศหน้าโรงเรียน">
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision and Mission -->
+    <section class="vision-mission">
+        <div class="vm-grid">
+            <div class="vm-card reveal fade-left">
+                <i class="fa-solid fa-eye vm-icon"></i>
+                <h3>วิสัยทัศน์ (Vision)</h3>
+                <p>เป็นองค์กรแห่งการเรียนรู้ชั้นนำ ที่มุ่งจัดการศึกษาระดับประถมอย่างมีคุณภาพ
+                    สร้างนวัตกรตัวน้อยที่มีทักษะแห่งศตวรรษที่ 21 เปี่ยมล้นด้วยคุณธรรม จริยธรรม
+                    และความรับผิดชอบต่อสังคมส่วนรวม</p>
+            </div>
+            <div class="vm-card reveal fade-right">
+                <i class="fa-solid fa-bullseye vm-icon"></i>
+                <h3>พันธกิจ (Mission)</h3>
+                <p>1. จัดการเรียนการสอนที่เน้นผู้เรียนเป็นสำคัญ ส่งเสริมความคิดสร้างสรรค์<br>
+                    2. พัฒนาศักยภาพครูผู้สอนให้มีความเชี่ยวชาญในวิชาชีพยุคใหม่<br>
+                    3. ปลูกฝังค่านิยมอันดีงามและจิตสาธารณะในตัวนักเรียน<br>
+                    4. สร้างภาคีเครือข่ายความร่วมมือที่ดีระหว่าง โรงเรียน ชุมชน และผู้ปกครอง</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Message -->
+    <section class="about-section reveal fade-bottom">
+        <div class="director-msg">
+            <img src="3.jpeg" alt="ผู้อำนวยการโรงเรียน" class="director-img">
+            <h2>สารจากผู้อำนวยการ</h2>
+            <blockquote>"ที่ฉัตรดรุณ เราไม่ได้สอนแค่ให้เด็กเก่งวิชาการ แต่เราสอนให้เขามีความสุขกับการเรียนรู้
+                เคารพซึ่งกันและกัน และพร้อมที่อ้าแขนรับความท้าทายใหม่ ๆ คณะครูทุกคนเปรียบเสมือนพ่อแม่คนที่สอง
+                ที่พร้อมจะผลักดันและอุ้มชูเด็กๆ ทุกคนให้เดินไปถึงฝั่งฝันอย่างสุดกำลัง"</blockquote>
+            <p class="director-title">ผู้อำนวยการ โรงเรียนฉัตรดรุณ</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+                    </a>
+                    <p>โรงเรียนประถมศึกษาทางเลือก สร้างสรรค์พัฒนาการสมวัย อบอุ่นเหมือนอยู่บ้าน</p>
+                </div>
+                <div class="footer-links">
+                    <h3>เมนูทางลัด</h3>
+                    <ul>
+                        <li><a href="index.html#home">หน้าแรก</a></li>
+                        <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                        <li><a href="index.html#curriculum">หลักสูตร</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>ติดต่อเรา</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> กรุงเทพฯ</p>
+                    <p><i class="fa-solid fa-phone"></i> 02-XXX-XXXX</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

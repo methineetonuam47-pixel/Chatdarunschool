@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิชาประวัติศาสตร์ ป.5 - โรงเรียนฉัตรดรุณ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 150px 20px 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-light), var(--tertiary));
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            color: #009688;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .content-card {
+            background: white;
+            padding: 40px 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 30px;
+            line-height: 1.8;
+            border-top: 5px solid #009688;
+        }
+
+        .content-card h2 {
+            color: var(--text-main);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .content-card h2 i {
+            color: #009688;
+        }
+
+        .content-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .content-card ul li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #E0E0E0;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .content-card ul li::before {
+            content: '\f0da';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: #009688;
+        }
+
+        .btn-back {
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 30px;
+            background-color: var(--text-main);
+            color: white;
+            font-weight: 500;
+            text-decoration: none;
+            transition: var(--transition);
+            margin-top: 20px;
+        }
+
+        .btn-back:hover {
+            background-color: #009688;
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">หน้าแรก</a></li>
+                <li><a href="about_school.html">เกี่ยวกับโรงเรียน</a></li>
+                <li><a href="index.html#about">เกี่ยวกับเรา</a></li>
+                <li class="dropdown">
+                    <a href="index.html#curriculum" class="dropbtn" style="color: var(--accent);">หลักสูตร <i
+                            class="fa-solid fa-chevron-down" style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="grade1.html">ป.1</a></li>
+                        <li><a href="grade2.html">ป.2</a></li>
+                        <li><a href="grade3.html">ป.3</a></li>
+                        <li><a href="grade4.html">ป.4</a></li>
+                        <li><a href="grade5.html" style="color: var(--accent);">ป.5</a></li>
+                        <li><a href="grade6.html">ป.6</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#gallery">กิจกรรม</a></li>
+                <li><a href="index.html#contact" class="btn-contact">ติดต่อเรา</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="reveal fade-bottom">
+            <div style="font-size: 4rem; color: #009688; margin-bottom: 20px;"><i
+                    class="fa-solid fa-hourglass-half"></i></div>
+            <h1>วิชาประวัติศาสตร์ ป.5</h1>
+            <p>พัฒนาการของอาณาจักรอยุธยา อาณาจักรธนบุรี และบุคคลสำคัญในประวัติศาสตร์</p>
+        </div>
+    </header>
+
+    <section class="content-section reveal fade-bottom">
+        <div class="content-card">
+            <h2><i class="fa-solid fa-book-open"></i> คำอธิบายรายวิชา</h2>
+            <p>ศึกษาพัฒนาการทางประวัติศาสตร์ของชาติไทยในสมัยอาณาจักรอยุธยาและอาณาจักรธนบุรี
+                เจาะลึกถึงปัจจัยที่ส่งผลต่อความเจริญรุ่งเรืองและการเสื่อมอำนาจ ทั้งในด้านการเมืองการปกครอง เศรษฐกิจ
+                สังคม และภูมิปัญญา รวมถึงศึกษาและยกย่องบทบาทของบุคคลสำคัญที่มีส่วนในการกอบกู้เอกราชและสร้างสรรค์ชาติไทย
+            </p>
+        </div>
+
+        <div class="content-card">
+            <h2><i class="fa-solid fa-list-check"></i> หน่วยการเรียนรู้หลัก</h2>
+            <ul>
+                <li>หน่วยการเรียนรู้ที่ 1: พัฒนาการทางการเมือง การปกครอง และเศรษฐกิจสมัยอยุธยา</li>
+                <li>หน่วยการเรียนรู้ที่ 2: ความสัมพันธ์กับต่างชาติและภูมิปัญญาไทยสมัยอยุธยา</li>
+                <li>หน่วยการเรียนรู้ที่ 3: การกอบกู้เอกราชและพัฒนาการของอาณาจักรธนบุรี</li>
+                <li>หน่วยการเรียนรู้ที่ 4: บุคคลสำคัญและวีรกรรมในสมัยอยุธยาและธนบุรี (เช่น สมเด็จพระนเรศวรมหาราช
+                    สมเด็จพระเจ้าตากสินมหาราช)</li>
+            </ul>
+        </div>
+
+        <div class="content-card">
+            <h2><i class="fa-solid fa-bullseye"></i> จุดประสงค์การเรียนรู้</h2>
+            <ul>
+                <li>อธิบายพัฒนาการของอาณาจักรอยุธยาและธนบุรีในมิติต่างๆ ได้</li>
+                <li>ระบุปัจจัยส่งเสริมความเจริญรุ่งเรืองและความเสื่อมของอาณาจักรในอดีตได้</li>
+                <li>บอกเล่าประวัติและยกย่องวีรกรรมของบุคคลสำคัญในประวัติศาสตร์ชาติไทยได้</li>
+                <li>สร้างความภูมิใจในภูมิปัญญาดั้งเดิมและวัฒนธรรมไทยจากสมัยอยุธยาถึงธนบุรี</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="grade5.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> ย้อนกลับไปหน้า ป.5</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="index.html" class="logo footer-logo">
+                        <i class="fa-solid fa-school"></i> <span>ฉัตรดรุณ</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
